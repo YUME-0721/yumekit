@@ -9,7 +9,7 @@ tags:
   - Web服务器
   - Docker
 category: Linux运维
-image: https://img.072199.xyz/file/blog/1788016843407.png
+image: https://img.2780666.xyz/file/blog/1788016843407.png
 pinned: false
 ---
 

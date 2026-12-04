@@ -24,7 +24,7 @@ pinned: false
 
 为了打破这种尴尬，我重新设计并搭建了一套**“博客即笔记，笔记即博客”**的全自动流转方案。核心目标只有一个：**让写作重回无压力状态，在本地 Obsidian 里写完即发布**。
 
-![image.png](https://img.072199.xyz/file/blog/1786103977193.png)
+![image.png](https://img.2780666.xyz/file/blog/1786103977193.png)
 ---
 
 ## 🗺️ 全景架构流转图

@@ -9,7 +9,7 @@ tags:
   - MySQL
   - Docker
 category: Linux运维
-image: https://img.072199.xyz/file/blog/1788015315874.png
+image: https://img.2780666.xyz/file/blog/1788015315874.png
 pinned: false
 ---
 

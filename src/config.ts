@@ -142,7 +142,7 @@ export const navBarConfig: NavBarConfig = {
 				},
 				{
 					name: "画廊",
-					url: "https://img.072199.xyz/browse/wallpaper",
+					url: "https://img.2780666.xyz/browse/wallpaper",
 					icon: "material-symbols:photo-library-rounded",
 					external: true,
 				},

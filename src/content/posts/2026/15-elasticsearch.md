@@ -9,7 +9,7 @@ tags:
   - Elasticsearch
   - Docker
 category: Linux运维
-image: https://img.072199.xyz/file/blog/1788017336035.png
+image: https://img.2780666.xyz/file/blog/1788017336035.png
 pinned: false
 ---
 

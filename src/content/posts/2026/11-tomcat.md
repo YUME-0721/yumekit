@@ -9,7 +9,7 @@ tags:
   - Tomcat
   - Docker
 category: Linux运维
-image: https://img.072199.xyz/file/blog/1788016404357.png
+image: https://img.2780666.xyz/file/blog/1788016404357.png
 pinned: false
 ---
 ## 📌 什么是 Tomcat？

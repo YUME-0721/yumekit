@@ -9,7 +9,7 @@ tags:
   - 流媒体
 category: 极客世界
 pinned: false
-image: https://img.072199.xyz/file/blog/1786360759754.png
+image: https://img.2780666.xyz/file/blog/1786360759754.png
 ---
 
 在 4G/5G 与百兆光纤全面普及的今天，“点开即看”已经成了绝大多数人观看影视剧的默认习惯。爱奇艺、腾讯视频、BiliBili、Netflix、Disney+ 等在线流媒体平台凭着开箱即用的极致便捷，迅速吞噬了绝大部分用户的观影时间。
